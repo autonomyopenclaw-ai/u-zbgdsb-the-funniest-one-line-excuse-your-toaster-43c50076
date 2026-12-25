@@ -7,9 +7,10 @@ OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 ENTRY_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 
 # One-line first-person excuse from a guilty toaster for burning breakfast
+# Concrete detail: the crumb tray the toaster resents; owner habit: walking away
 ENTRY = (
-    "Setting 7 was supposed to toast, not cremate—I blame the crumb tray "
-    "you never clean and your habit of walking away while I scream."
+    "Setting 6 was supposed to toast, not cremate—I blame the crumb tray "
+    "you never empty and your habit of walking away while I scream for mercy."
 )
 
 def main():
